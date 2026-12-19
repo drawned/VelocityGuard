@@ -1,0 +1,17 @@
+# VelocityGuard
+#
+# Add the IPs that should be blocked to the list below (exact IPv4 or IPv6 addresses).
+# Blocked IPs cannot ping the server, respond to queries, or start a login.
+#
+# Example:
+# blocked-ips:
+#   - 203.0.113.10
+#   - 198.51.100.7
+blocked-ips: []
+
+# Message sent to players from a blocked IP when they try to join.
+# MiniMessage format: https://docs.advntr.dev/minimessage/format.html
+kick-message: "<red>You are blocked from this server.</red>"
+
+# Disconnect already-connected players from that IP when it is banned by command.
+kick-online-on-ban: true

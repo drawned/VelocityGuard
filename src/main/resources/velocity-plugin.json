@@ -1,0 +1,10 @@
+{
+  "id": "velocityguard",
+  "name": "VelocityGuard",
+  "version": "${version}",
+  "description": "Blocks malicious IPs from pinging, querying, or attempting to log in.",
+  "authors": [
+    "drawn"
+  ],
+  "main": "me.drawn.velocityguard.VelocityGuard"
+}
